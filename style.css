@@ -1,0 +1,15 @@
+.carousel-item img {
+    height: 300px;
+    object-fit: cover;
+    object-position: left;
+}
+
+@media (min-width: 768px) {
+    .carousel-item img {
+        height: auto;
+    }
+}
+
+.card-img-top {
+    height: 400px;
+}
